@@ -431,7 +431,7 @@
         "date": "2026-11-30",
         "actual_return": -0.04823350311736585,
         "predicted_return": -0.01995836695430628,
-        "actual_pump_eur_per_l": 1.7382,
+        "actual_pump_eur_per_l": 1.731,
         "predicted_pump_eur_per_l": 1.9217762731574484,
         "direction_correct": true
       }
@@ -884,7 +884,7 @@
         "date": "2026-11-30",
         "actual_return": -0.0351781818339747,
         "predicted_return": -0.020494077062956112,
-        "actual_pump_eur_per_l": 1.7694,
+        "actual_pump_eur_per_l": 1.7629,
         "predicted_pump_eur_per_l": 2.081067759307351,
         "direction_correct": true
       }
@@ -905,7 +905,7 @@
     },
     "explanation": "Prices likely to fall over the next 1\u20133 weeks. Brent-in-EUR -1.2% over the prior 2 weeks and -14.3% over the prior 6 weeks (currently \u20ac87.81/bbl). NWE_GASOIL refined-product proxy (\u20ac2.35/gal) -2.8% last week, -19.9% over 4 weeks. Crack spread NWE_GASOIL\u2212Brent \u20ac+12.88/bbl (-1.71 vs 4 weeks ago) \u2014 refining margin. Brent forward curve in contango (front-vs-BNO 4-week spread -3.7%). WTI 12-month ladder shows contango (front-vs-USL 4-week spread -7.0%). Last week's wholesale diesel return was -2.6%. No Irish excise/carbon-tax changes flagged in the \u00b13-week window. Model estimate: -2.1% weekly change in wholesale diesel. Pump \u20ac2.114 projected to \u20ac2.082 next week (80% band \u20ac2.037\u2013\u20ac2.126). Confidence 65% (high), walk-forward R\u00b2 0.12 (in-sample 0.45), trained on 962 weeks."
   },
-  "generated_at": "2026-12-06T15:36:03.214412Z",
+  "generated_at": "2026-12-07T19:08:08.065061Z",
   "brent_source": "YFINANCE_BZF",
   "notes": []
 }
