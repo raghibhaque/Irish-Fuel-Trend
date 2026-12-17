@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T17:08:44.325803Z",
-  "snapshot_date": "2026-12-16",
+  "generated_at": "2026-12-17T12:58:13.264406Z",
+  "snapshot_date": "2026-12-17",
   "counties": [
     {
       "county": "Carlow",
@@ -11,17 +11,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.042995159059474375,
-        "basis_raw_eur_per_litre": 0.08599031811894875,
+        "basis_eur_per_litre": 0.04482262569832407,
+        "basis_raw_eur_per_litre": 0.08964525139664814,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 2.0013951590594745,
-        "predicted_pump_eur_per_l": 1.9797754492917699,
-        "predicted_pump_low_eur_per_l": 1.9463940012529282,
-        "predicted_pump_high_eur_per_l": 2.0131568973306115,
-        "predicted_pump_3w_eur_per_l": 1.9377909600149725,
+        "current_pump_eur_per_l": 2.0032226256983243,
+        "predicted_pump_eur_per_l": 1.9816029159306194,
+        "predicted_pump_low_eur_per_l": 1.9482214678917777,
+        "predicted_pump_high_eur_per_l": 2.0149843639694613,
+        "predicted_pump_3w_eur_per_l": 1.9396184266538223,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -504,17 +504,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.030787564766839415,
-        "basis_raw_eur_per_litre": 0.06157512953367883,
+        "basis_eur_per_litre": 0.031573202614378904,
+        "basis_raw_eur_per_litre": 0.06314640522875781,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1496875647668388,
-        "predicted_pump_eur_per_l": 2.133841278218603,
-        "predicted_pump_low_eur_per_l": 2.0896588591577485,
-        "predicted_pump_high_eur_per_l": 2.1780236972794578,
-        "predicted_pump_3w_eur_per_l": 2.1026633007617255,
+        "current_pump_eur_per_l": 2.1504732026143785,
+        "predicted_pump_eur_per_l": 2.134626916066143,
+        "predicted_pump_low_eur_per_l": 2.0904444970052882,
+        "predicted_pump_high_eur_per_l": 2.1788093351269975,
+        "predicted_pump_3w_eur_per_l": 2.1034489386092647,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -1044,21 +1044,21 @@
       "petrol": {
         "fuel_type": "petrol",
         "crowd_median_eur_per_litre": 1.999,
-        "station_count": 12,
+        "station_count": 11,
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.04799471897397205,
-        "basis_raw_eur_per_litre": 0.08799031811894875,
+        "basis_eur_per_litre": 0.04800465549348236,
+        "basis_raw_eur_per_litre": 0.09164525139664814,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 2.006394718973972,
-        "predicted_pump_eur_per_l": 1.9847750092062675,
-        "predicted_pump_low_eur_per_l": 1.9519029683026379,
-        "predicted_pump_high_eur_per_l": 2.017647050109897,
-        "predicted_pump_3w_eur_per_l": 1.9427905199294702,
+        "current_pump_eur_per_l": 2.0064046554934825,
+        "predicted_pump_eur_per_l": 1.9847849457257778,
+        "predicted_pump_low_eur_per_l": 1.9516803843744956,
+        "predicted_pump_high_eur_per_l": 2.0178895070770597,
+        "predicted_pump_3w_eur_per_l": 1.9428004564489805,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -1351,22 +1351,22 @@
       },
       "diesel": {
         "fuel_type": "diesel",
-        "crowd_median_eur_per_litre": 2.134,
-        "station_count": 16,
+        "crowd_median_eur_per_litre": 2.138,
+        "station_count": 15,
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.034815464328417804,
-        "basis_raw_eur_per_litre": 0.056575129533678936,
+        "basis_eur_per_litre": 0.03728784313725475,
+        "basis_raw_eur_per_litre": 0.06214640522875792,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1537154643284175,
-        "predicted_pump_eur_per_l": 2.137869177780182,
-        "predicted_pump_low_eur_per_l": 2.094554646106978,
-        "predicted_pump_high_eur_per_l": 2.1811837094533857,
-        "predicted_pump_3w_eur_per_l": 2.106691200323304,
+        "current_pump_eur_per_l": 2.1561878431372543,
+        "predicted_pump_eur_per_l": 2.1403415565890187,
+        "predicted_pump_low_eur_per_l": 2.096929736147243,
+        "predicted_pump_high_eur_per_l": 2.1837533770307944,
+        "predicted_pump_3w_eur_per_l": 2.1091635791321406,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -1814,17 +1814,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.040852071395639816,
-        "basis_raw_eur_per_litre": 0.07799031811894874,
+        "basis_eur_per_litre": 0.042766560255387116,
+        "basis_raw_eur_per_litre": 0.08164525139664813,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9992520713956399,
-        "predicted_pump_eur_per_l": 1.9776323616279352,
-        "predicted_pump_low_eur_per_l": 1.944527800276653,
-        "predicted_pump_high_eur_per_l": 2.010736922979217,
-        "predicted_pump_3w_eur_per_l": 1.9356478723511379,
+        "current_pump_eur_per_l": 2.0011665602553874,
+        "predicted_pump_eur_per_l": 1.9795468504876825,
+        "predicted_pump_low_eur_per_l": 1.9464422891364004,
+        "predicted_pump_high_eur_per_l": 2.0126514118389647,
+        "predicted_pump_3w_eur_per_l": 1.9375623612108852,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -2406,6 +2406,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.71,
             "station_count": 3
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.71,
+            "station_count": 3
           }
         ],
         "stations": []
@@ -2417,17 +2422,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.04034232624620337,
-        "basis_raw_eur_per_litre": 0.06157512953367883,
+        "basis_eur_per_litre": 0.041371782736082705,
+        "basis_raw_eur_per_litre": 0.06314640522875781,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.159242326246203,
-        "predicted_pump_eur_per_l": 2.143396039697967,
-        "predicted_pump_low_eur_per_l": 2.1003128051230493,
-        "predicted_pump_high_eur_per_l": 2.186479274272885,
-        "predicted_pump_3w_eur_per_l": 2.112218062241089,
+        "current_pump_eur_per_l": 2.1602717827360824,
+        "predicted_pump_eur_per_l": 2.144425496187847,
+        "predicted_pump_low_eur_per_l": 2.101342261612929,
+        "predicted_pump_high_eur_per_l": 2.1875087307627648,
+        "predicted_pump_3w_eur_per_l": 2.1132475187309687,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -3113,22 +3118,22 @@
       "county": "Cork",
       "petrol": {
         "fuel_type": "petrol",
-        "crowd_median_eur_per_litre": 1.719,
-        "station_count": 22,
+        "crowd_median_eur_per_litre": 1.714,
+        "station_count": 20,
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.005980828220858797,
-        "basis_raw_eur_per_litre": 0.008699386503067341,
+        "basis_eur_per_litre": 0.00459829059829057,
+        "basis_raw_eur_per_litre": 0.006897435897435855,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.964380828220859,
-        "predicted_pump_eur_per_l": 1.9427611184531544,
-        "predicted_pump_low_eur_per_l": 1.9110772656616242,
-        "predicted_pump_high_eur_per_l": 1.9744449712446845,
-        "predicted_pump_3w_eur_per_l": 1.900776629176357,
+        "current_pump_eur_per_l": 1.9629982905982908,
+        "predicted_pump_eur_per_l": 1.9413785808305861,
+        "predicted_pump_low_eur_per_l": 1.9095498033930236,
+        "predicted_pump_high_eur_per_l": 1.9732073582681486,
+        "predicted_pump_3w_eur_per_l": 1.8993940915537888,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -3760,6 +3765,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.738,
             "station_count": 32
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.738,
+            "station_count": 32
           }
         ],
         "stations": [
@@ -3798,21 +3808,21 @@
       "diesel": {
         "fuel_type": "diesel",
         "crowd_median_eur_per_litre": 1.899,
-        "station_count": 25,
+        "station_count": 22,
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.004805945499587143,
-        "basis_raw_eur_per_litre": 0.006728323699422001,
+        "basis_eur_per_litre": 0.009033837579618106,
+        "basis_raw_eur_per_litre": 0.013140127388535427,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.123705945499587,
-        "predicted_pump_eur_per_l": 2.107859658951351,
-        "predicted_pump_low_eur_per_l": 2.0650743091915444,
-        "predicted_pump_high_eur_per_l": 2.150645008711158,
-        "predicted_pump_3w_eur_per_l": 2.076681681494473,
+        "current_pump_eur_per_l": 2.1279338375796177,
+        "predicted_pump_eur_per_l": 2.112087551031382,
+        "predicted_pump_low_eur_per_l": 2.069173315530625,
+        "predicted_pump_high_eur_per_l": 2.1550017865321394,
+        "predicted_pump_3w_eur_per_l": 2.080909573574504,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -4444,6 +4454,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.924,
             "station_count": 40
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.919,
+            "station_count": 38
           }
         ],
         "stations": [
@@ -4892,21 +4907,21 @@
       "petrol": {
         "fuel_type": "petrol",
         "crowd_median_eur_per_litre": 1.978,
-        "station_count": 21,
+        "station_count": 19,
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.0453805380805781,
-        "basis_raw_eur_per_litre": 0.06699031811894862,
+        "basis_eur_per_litre": 0.04628481988056249,
+        "basis_raw_eur_per_litre": 0.07064525139664801,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 2.003780538080578,
-        "predicted_pump_eur_per_l": 1.9821608283128735,
-        "predicted_pump_low_eur_per_l": 1.9504078812906134,
-        "predicted_pump_high_eur_per_l": 2.013913775335134,
-        "predicted_pump_3w_eur_per_l": 1.9401763390360762,
+        "current_pump_eur_per_l": 2.0046848198805627,
+        "predicted_pump_eur_per_l": 1.983065110112858,
+        "predicted_pump_low_eur_per_l": 1.9511527297482045,
+        "predicted_pump_high_eur_per_l": 2.0149774904775115,
+        "predicted_pump_3w_eur_per_l": 1.9410806208360607,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -5488,6 +5503,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.804,
             "station_count": 6
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.804,
+            "station_count": 6
           }
         ],
         "stations": []
@@ -5495,21 +5515,21 @@
       "diesel": {
         "fuel_type": "diesel",
         "crowd_median_eur_per_litre": 2.139,
-        "station_count": 25,
+        "station_count": 23,
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.043982235381199164,
-        "basis_raw_eur_per_litre": 0.06157512953367883,
+        "basis_eur_per_litre": 0.04401113091701302,
+        "basis_raw_eur_per_litre": 0.06314640522875781,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1628822353811987,
-        "predicted_pump_eur_per_l": 2.147035948832963,
-        "predicted_pump_low_eur_per_l": 2.1042505990731564,
-        "predicted_pump_high_eur_per_l": 2.18982129859277,
-        "predicted_pump_3w_eur_per_l": 2.115857971376085,
+        "current_pump_eur_per_l": 2.1629111309170126,
+        "predicted_pump_eur_per_l": 2.147064844368777,
+        "predicted_pump_low_eur_per_l": 2.1041972618345373,
+        "predicted_pump_high_eur_per_l": 2.1899324269030167,
+        "predicted_pump_3w_eur_per_l": 2.115886866911899,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -6091,6 +6111,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.979,
             "station_count": 5
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.979,
+            "station_count": 5
           }
         ],
         "stations": []
@@ -6463,21 +6488,21 @@
       "petrol": {
         "fuel_type": "petrol",
         "crowd_median_eur_per_litre": 1.699,
-        "station_count": 50,
+        "station_count": 48,
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": -0.009417177914110564,
-        "basis_raw_eur_per_litre": -0.011300613496932677,
+        "basis_eur_per_litre": -0.0067055702917771425,
+        "basis_raw_eur_per_litre": -0.008102564102564047,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9489828220858896,
-        "predicted_pump_eur_per_l": 1.927363112318185,
-        "predicted_pump_low_eur_per_l": 1.8965034124951163,
-        "predicted_pump_high_eur_per_l": 1.9582228121412535,
-        "predicted_pump_3w_eur_per_l": 1.8853786230413876,
+        "current_pump_eur_per_l": 1.951694429708223,
+        "predicted_pump_eur_per_l": 1.9300747199405184,
+        "predicted_pump_low_eur_per_l": 1.8991876907345573,
+        "predicted_pump_high_eur_per_l": 1.9609617491464795,
+        "predicted_pump_3w_eur_per_l": 1.888090230663721,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -7109,6 +7134,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.739,
             "station_count": 77
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.739,
+            "station_count": 77
           }
         ],
         "stations": [
@@ -7140,22 +7170,22 @@
       },
       "diesel": {
         "fuel_type": "diesel",
-        "crowd_median_eur_per_litre": 1.89,
-        "station_count": 51,
+        "crowd_median_eur_per_litre": 1.888,
+        "station_count": 49,
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": -0.0018992703496636726,
-        "basis_raw_eur_per_litre": -0.002271676300578118,
+        "basis_eur_per_litre": 0.0017773939328513564,
+        "basis_raw_eur_per_litre": 0.0021401273885353067,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1170007296503357,
-        "predicted_pump_eur_per_l": 2.1011544431021,
-        "predicted_pump_low_eur_per_l": 2.0588544190309257,
-        "predicted_pump_high_eur_per_l": 2.1434544671732745,
-        "predicted_pump_3w_eur_per_l": 2.069976465645222,
+        "current_pump_eur_per_l": 2.120677393932851,
+        "predicted_pump_eur_per_l": 2.1048311073846153,
+        "predicted_pump_low_eur_per_l": 2.062511931061331,
+        "predicted_pump_high_eur_per_l": 2.1471502837078997,
+        "predicted_pump_3w_eur_per_l": 2.073653129927737,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -7787,6 +7817,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.919,
             "station_count": 77
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.919,
+            "station_count": 76
           }
         ],
         "stations": [
@@ -8450,22 +8485,22 @@
       "county": "Galway",
       "petrol": {
         "fuel_type": "petrol",
-        "crowd_median_eur_per_litre": 1.759,
-        "station_count": 10,
+        "crowd_median_eur_per_litre": 1.749,
+        "station_count": 11,
         "window_days": 30,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.006618965517241393,
-        "basis_raw_eur_per_litre": 0.013237931034482786,
+        "basis_eur_per_litre": 0.0028569814366427187,
+        "basis_raw_eur_per_litre": 0.005454237288136099,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9650189655172414,
-        "predicted_pump_eur_per_l": 1.943399255749537,
-        "predicted_pump_low_eur_per_l": 1.9100178077106953,
-        "predicted_pump_high_eur_per_l": 1.9767807037883787,
-        "predicted_pump_3w_eur_per_l": 1.9014147664727394,
+        "current_pump_eur_per_l": 1.961256981436643,
+        "predicted_pump_eur_per_l": 1.9396372716689383,
+        "predicted_pump_low_eur_per_l": 1.9065327103176561,
+        "predicted_pump_high_eur_per_l": 1.9727418330202204,
+        "predicted_pump_3w_eur_per_l": 1.897652782392141,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -9097,28 +9132,40 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.759,
             "station_count": 10
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.749,
+            "station_count": 11
           }
         ],
-        "stations": []
+        "stations": [
+          {
+            "name": "Top",
+            "brand": "Top",
+            "price_eur_per_litre": 1.659,
+            "reported_at": "2026-12-17T08:29:56.597317+00:00"
+          }
+        ]
       },
       "diesel": {
         "fuel_type": "diesel",
-        "crowd_median_eur_per_litre": 1.944,
-        "station_count": 10,
+        "crowd_median_eur_per_litre": 1.939,
+        "station_count": 11,
         "window_days": 30,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.007366776315789303,
-        "basis_raw_eur_per_litre": 0.014733552631578606,
+        "basis_eur_per_litre": 0.005863900675781908,
+        "basis_raw_eur_per_litre": 0.011194719471947279,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1262667763157888,
-        "predicted_pump_eur_per_l": 2.110420489767553,
-        "predicted_pump_low_eur_per_l": 2.0662380707066985,
-        "predicted_pump_high_eur_per_l": 2.1546029088284078,
-        "predicted_pump_3w_eur_per_l": 2.079242512310675,
+        "current_pump_eur_per_l": 2.1247639006757817,
+        "predicted_pump_eur_per_l": 2.108917614127546,
+        "predicted_pump_low_eur_per_l": 2.0649440190600523,
+        "predicted_pump_high_eur_per_l": 2.15289120919504,
+        "predicted_pump_3w_eur_per_l": 2.0777396366706675,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -9750,6 +9797,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.944,
             "station_count": 10
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.939,
+            "station_count": 11
           }
         ],
         "stations": []
@@ -9910,17 +9962,17 @@
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": -0.005022494887525634,
-        "basis_raw_eur_per_litre": -0.011300613496932677,
+        "basis_eur_per_litre": -0.0036011396011395766,
+        "basis_raw_eur_per_litre": -0.008102564102564047,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9533775051124744,
-        "predicted_pump_eur_per_l": 1.9317577953447698,
-        "predicted_pump_low_eur_per_l": 1.8976264889945889,
-        "predicted_pump_high_eur_per_l": 1.9658891016949507,
-        "predicted_pump_3w_eur_per_l": 1.8897733060679724,
+        "current_pump_eur_per_l": 1.9547988603988606,
+        "predicted_pump_eur_per_l": 1.933179150631156,
+        "predicted_pump_low_eur_per_l": 1.899047844280975,
+        "predicted_pump_high_eur_per_l": 1.9673104569813369,
+        "predicted_pump_3w_eur_per_l": 1.8911946613543587,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -10552,6 +10604,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.749,
             "station_count": 24
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.749,
+            "station_count": 24
           }
         ],
         "stations": [
@@ -10560,18 +10617,6 @@
             "brand": null,
             "price_eur_per_litre": 1.649,
             "reported_at": "2026-12-04T09:46:38.373762+00:00"
-          },
-          {
-            "name": "Foley's Inver",
-            "brand": "Inver",
-            "price_eur_per_litre": 1.659,
-            "reported_at": "2026-12-11T18:48:22.587391+00:00"
-          },
-          {
-            "name": "Applegreen",
-            "brand": "Applegreen",
-            "price_eur_per_litre": 1.659,
-            "reported_at": "2026-12-11T18:29:18.777691+00:00"
           }
         ]
       },
@@ -10582,17 +10627,17 @@
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.003187100699726211,
-        "basis_raw_eur_per_litre": 0.006728323699422001,
+        "basis_eur_per_litre": 0.006224270868253623,
+        "basis_raw_eur_per_litre": 0.013140127388535427,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.122087100699726,
-        "predicted_pump_eur_per_l": 2.1062408141514903,
-        "predicted_pump_low_eur_per_l": 2.06180449843935,
-        "predicted_pump_high_eur_per_l": 2.1506771298636305,
-        "predicted_pump_3w_eur_per_l": 2.0750628366946122,
+        "current_pump_eur_per_l": 2.125124270868253,
+        "predicted_pump_eur_per_l": 2.1092779843200176,
+        "predicted_pump_low_eur_per_l": 2.0648416686078774,
+        "predicted_pump_high_eur_per_l": 2.1537143000321577,
+        "predicted_pump_3w_eur_per_l": 2.0781000068631394,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -11209,6 +11254,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.949,
             "station_count": 24
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.949,
+            "station_count": 24
           }
         ],
         "stations": [
@@ -11350,22 +11400,22 @@
       "county": "Kildare",
       "petrol": {
         "fuel_type": "petrol",
-        "crowd_median_eur_per_litre": 1.769,
+        "crowd_median_eur_per_litre": 1.729,
         "station_count": 9,
         "window_days": 30,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.011007441016333955,
-        "basis_raw_eur_per_litre": 0.023237931034482795,
+        "basis_eur_per_litre": -0.0068900981266723825,
+        "basis_raw_eur_per_litre": -0.014545762711863919,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.969407441016334,
-        "predicted_pump_eur_per_l": 1.9477877312486294,
-        "predicted_pump_low_eur_per_l": 1.9140709539238332,
-        "predicted_pump_high_eur_per_l": 1.9815045085734255,
-        "predicted_pump_3w_eur_per_l": 1.905803241971832,
+        "current_pump_eur_per_l": 1.9515099018733277,
+        "predicted_pump_eur_per_l": 1.929890192105623,
+        "predicted_pump_low_eur_per_l": 1.896173414780827,
+        "predicted_pump_high_eur_per_l": 1.9636069694304192,
+        "predicted_pump_3w_eur_per_l": 1.8879057028288257,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -11997,6 +12047,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.769,
             "station_count": 9
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.729,
+            "station_count": 9
           }
         ],
         "stations": [
@@ -12011,21 +12066,21 @@
       "diesel": {
         "fuel_type": "diesel",
         "crowd_median_eur_per_litre": 1.939,
-        "station_count": 10,
-        "window_days": 14,
+        "station_count": 14,
+        "window_days": 30,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.023364161849711018,
-        "basis_raw_eur_per_litre": 0.046728323699422036,
+        "basis_eur_per_litre": 0.006530253025302579,
+        "basis_raw_eur_per_litre": 0.011194719471947279,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1422641618497105,
-        "predicted_pump_eur_per_l": 2.126417875301475,
-        "predicted_pump_low_eur_per_l": 2.0822354562406202,
-        "predicted_pump_high_eur_per_l": 2.1706002943623295,
-        "predicted_pump_3w_eur_per_l": 2.0952398978445967,
+        "current_pump_eur_per_l": 2.125430253025302,
+        "predicted_pump_eur_per_l": 2.1095839664770666,
+        "predicted_pump_low_eur_per_l": 2.0660612251662087,
+        "predicted_pump_high_eur_per_l": 2.1531067077879245,
+        "predicted_pump_3w_eur_per_l": 2.0784059890201885,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -12657,6 +12712,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.949,
             "station_count": 14
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.939,
+            "station_count": 14
           }
         ],
         "stations": [
@@ -12665,6 +12725,12 @@
             "brand": "Emo",
             "price_eur_per_litre": 1.788,
             "reported_at": "2026-12-16T16:47:51.528222+00:00"
+          },
+          {
+            "name": "Circle K",
+            "brand": "Circle K",
+            "price_eur_per_litre": 1.799,
+            "reported_at": "2026-12-16T18:16:01.940638+00:00"
           }
         ]
       },
@@ -12941,17 +13007,17 @@
         "window_days": 30,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": -0.02078314176245202,
-        "basis_raw_eur_per_litre": -0.046762068965517045,
+        "basis_eur_per_litre": -0.01979811676082842,
+        "basis_raw_eur_per_litre": -0.044545762711863945,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9376168582375481,
-        "predicted_pump_eur_per_l": 1.9159971484698435,
-        "predicted_pump_low_eur_per_l": 1.8818658421196626,
-        "predicted_pump_high_eur_per_l": 1.9501284548200244,
-        "predicted_pump_3w_eur_per_l": 1.8740126591930462,
+        "current_pump_eur_per_l": 1.9386018832391718,
+        "predicted_pump_eur_per_l": 1.9169821734714672,
+        "predicted_pump_low_eur_per_l": 1.8828508671212862,
+        "predicted_pump_high_eur_per_l": 1.951113479821648,
+        "predicted_pump_3w_eur_per_l": 1.8749976841946698,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -13543,6 +13609,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.699,
             "station_count": 8
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.699,
+            "station_count": 8
           }
         ],
         "stations": [
@@ -13561,17 +13632,17 @@
         "window_days": 30,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": -0.022633223684210724,
-        "basis_raw_eur_per_litre": -0.04526644736842145,
+        "basis_eur_per_litre": -0.02190264026402644,
+        "basis_raw_eur_per_litre": -0.04380528052805288,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.096266776315789,
-        "predicted_pump_eur_per_l": 2.0804204897675533,
-        "predicted_pump_low_eur_per_l": 2.0362380707066987,
-        "predicted_pump_high_eur_per_l": 2.124602908828408,
-        "predicted_pump_3w_eur_per_l": 2.0492425123106752,
+        "current_pump_eur_per_l": 2.096997359735973,
+        "predicted_pump_eur_per_l": 2.0811510731877374,
+        "predicted_pump_low_eur_per_l": 2.0369686541268828,
+        "predicted_pump_high_eur_per_l": 2.125333492248592,
+        "predicted_pump_3w_eur_per_l": 2.0499730957308593,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -14163,6 +14234,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.884,
             "station_count": 10
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.884,
+            "station_count": 10
           }
         ],
         "stations": [
@@ -14240,17 +14316,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.033827685569386756,
-        "basis_raw_eur_per_litre": 0.057990318118948725,
+        "basis_eur_per_litre": 0.035959729981378065,
+        "basis_raw_eur_per_litre": 0.061645251396648115,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9922276855693868,
-        "predicted_pump_eur_per_l": 1.9706079758016823,
-        "predicted_pump_low_eur_per_l": 1.9381046847327343,
-        "predicted_pump_high_eur_per_l": 2.00311126687063,
-        "predicted_pump_3w_eur_per_l": 1.9286234865248848,
+        "current_pump_eur_per_l": 1.9943597299813782,
+        "predicted_pump_eur_per_l": 1.9727400202136736,
+        "predicted_pump_low_eur_per_l": 1.9402367291447256,
+        "predicted_pump_high_eur_per_l": 2.0052433112826216,
+        "predicted_pump_3w_eur_per_l": 1.9307555309368762,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -14453,17 +14529,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.019880637113797905,
-        "basis_raw_eur_per_litre": 0.031575129533679025,
+        "basis_eur_per_litre": 0.02086995884773652,
+        "basis_raw_eur_per_litre": 0.033146405228758,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1387806371137974,
-        "predicted_pump_eur_per_l": 2.122934350565562,
-        "predicted_pump_low_eur_per_l": 2.0797058437543403,
-        "predicted_pump_high_eur_per_l": 2.1661628573767833,
-        "predicted_pump_3w_eur_per_l": 2.0917563731086837,
+        "current_pump_eur_per_l": 2.139769958847736,
+        "predicted_pump_eur_per_l": 2.1239236722995005,
+        "predicted_pump_low_eur_per_l": 2.080695165488279,
+        "predicted_pump_high_eur_per_l": 2.167152179110722,
+        "predicted_pump_3w_eur_per_l": 2.0927456948426224,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -14725,6 +14801,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.92,
             "station_count": 3
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.92,
+            "station_count": 3
           }
         ],
         "stations": []
@@ -14944,22 +15025,22 @@
       "county": "Limerick",
       "petrol": {
         "fuel_type": "petrol",
-        "crowd_median_eur_per_litre": 1.689,
-        "station_count": 17,
+        "crowd_median_eur_per_litre": 1.668,
+        "station_count": 14,
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": -0.013411497386957617,
-        "basis_raw_eur_per_litre": -0.021300613496932685,
+        "basis_eur_per_litre": -0.022809829059829107,
+        "basis_raw_eur_per_litre": -0.039102564102564186,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9449885026130425,
-        "predicted_pump_eur_per_l": 1.9233687928453378,
-        "predicted_pump_low_eur_per_l": 1.8912605583839304,
-        "predicted_pump_high_eur_per_l": 1.9554770273067452,
-        "predicted_pump_3w_eur_per_l": 1.8813843035685405,
+        "current_pump_eur_per_l": 1.935590170940171,
+        "predicted_pump_eur_per_l": 1.9139704611724664,
+        "predicted_pump_low_eur_per_l": 1.8814671701035184,
+        "predicted_pump_high_eur_per_l": 1.9464737522414144,
+        "predicted_pump_3w_eur_per_l": 1.871985971895669,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -15591,9 +15672,20 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.734,
             "station_count": 30
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.729,
+            "station_count": 31
           }
         ],
         "stations": [
+          {
+            "name": "Applegreen",
+            "brand": "Applegreen",
+            "price_eur_per_litre": 1.648,
+            "reported_at": "2026-12-16T22:52:21.145465+00:00"
+          },
           {
             "name": "Go Power Lock Quay",
             "brand": "Go",
@@ -15607,37 +15699,31 @@
             "reported_at": "2026-12-14T07:23:06.550711+00:00"
           },
           {
-            "name": "Inver",
-            "brand": "Inver",
+            "name": "Tom Whites Filling Station",
+            "brand": "Texaco",
             "price_eur_per_litre": 1.659,
-            "reported_at": "2026-12-12T15:01:01.491079+00:00"
-          },
-          {
-            "name": "Applegreen",
-            "brand": "Applegreen",
-            "price_eur_per_litre": 1.668,
-            "reported_at": "2026-12-15T11:09:13.711375+00:00"
+            "reported_at": "2026-12-16T20:09:24.830505+00:00"
           }
         ]
       },
       "diesel": {
         "fuel_type": "diesel",
         "crowd_median_eur_per_litre": 1.879,
-        "station_count": 15,
+        "station_count": 10,
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": -0.00796300578034681,
-        "basis_raw_eur_per_litre": -0.013271676300578017,
+        "basis_eur_per_litre": -0.003429936305732295,
+        "basis_raw_eur_per_litre": -0.00685987261146459,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.110936994219653,
-        "predicted_pump_eur_per_l": 2.0950907076714174,
-        "predicted_pump_low_eur_per_l": 2.0516788872296416,
-        "predicted_pump_high_eur_per_l": 2.138502528113193,
-        "predicted_pump_3w_eur_per_l": 2.063912730214539,
+        "current_pump_eur_per_l": 2.1154700636942674,
+        "predicted_pump_eur_per_l": 2.0996237771460318,
+        "predicted_pump_low_eur_per_l": 2.055441358085177,
+        "predicted_pump_high_eur_per_l": 2.1438061962068864,
+        "predicted_pump_3w_eur_per_l": 2.0684457996891537,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -16264,14 +16350,19 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.934,
             "station_count": 26
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.934,
+            "station_count": 26
           }
         ],
         "stations": [
           {
             "name": "Applegreen",
             "brand": "Applegreen",
-            "price_eur_per_litre": 1.848,
-            "reported_at": "2026-12-15T11:09:13.711375+00:00"
+            "price_eur_per_litre": 1.828,
+            "reported_at": "2026-12-16T22:52:21.145465+00:00"
           }
         ]
       },
@@ -16494,17 +16585,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": true,
-        "basis_eur_per_litre": -0.04575363070539429,
-        "basis_raw_eur_per_litre": -0.12200968188105143,
+        "basis_eur_per_litre": -0.04438303072625702,
+        "basis_raw_eur_per_litre": -0.11835474860335204,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9126463692946059,
-        "predicted_pump_eur_per_l": 1.8910266595269012,
-        "predicted_pump_low_eur_per_l": 1.8556809232469778,
-        "predicted_pump_high_eur_per_l": 1.9263723958068246,
-        "predicted_pump_3w_eur_per_l": 1.8490421702501039,
+        "current_pump_eur_per_l": 1.9140169692737432,
+        "predicted_pump_eur_per_l": 1.8923972595060385,
+        "predicted_pump_low_eur_per_l": 1.857051523226115,
+        "predicted_pump_high_eur_per_l": 1.927742995785962,
+        "predicted_pump_3w_eur_per_l": 1.8504127702292412,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -16591,6 +16682,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.789,
             "station_count": 5
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.789,
+            "station_count": 5
           }
         ],
         "stations": []
@@ -16602,17 +16698,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": true,
-        "basis_eur_per_litre": -0.03229259372142623,
-        "basis_raw_eur_per_litre": -0.07842487046632085,
+        "basis_eur_per_litre": -0.03164559784698195,
+        "basis_raw_eur_per_litre": -0.07685359477124187,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.0866074062785733,
-        "predicted_pump_eur_per_l": 2.0707611197303377,
-        "predicted_pump_low_eur_per_l": 2.025607250922065,
-        "predicted_pump_high_eur_per_l": 2.1159149885386106,
-        "predicted_pump_3w_eur_per_l": 2.0395831422734596,
+        "current_pump_eur_per_l": 2.0872544021530177,
+        "predicted_pump_eur_per_l": 2.071408115604782,
+        "predicted_pump_low_eur_per_l": 2.0262542467965092,
+        "predicted_pump_high_eur_per_l": 2.116561984413055,
+        "predicted_pump_3w_eur_per_l": 2.040230138147904,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -16699,6 +16795,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.998,
             "station_count": 5
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.998,
+            "station_count": 5
           }
         ],
         "stations": []
@@ -16764,22 +16865,22 @@
       "county": "Louth",
       "petrol": {
         "fuel_type": "petrol",
-        "crowd_median_eur_per_litre": 1.898,
-        "station_count": 13,
+        "crowd_median_eur_per_litre": 1.894,
+        "station_count": 12,
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": -0.007353298454507341,
-        "basis_raw_eur_per_litre": -0.01300968188105145,
+        "basis_eur_per_litre": -0.007284408329101125,
+        "basis_raw_eur_per_litre": -0.013354748603352062,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9510467015454929,
-        "predicted_pump_eur_per_l": 1.9294269917777882,
-        "predicted_pump_low_eur_per_l": 1.8967529913502446,
-        "predicted_pump_high_eur_per_l": 1.9621009922053319,
-        "predicted_pump_3w_eur_per_l": 1.8874425025009909,
+        "current_pump_eur_per_l": 1.951115591670899,
+        "predicted_pump_eur_per_l": 1.9294958819031944,
+        "predicted_pump_low_eur_per_l": 1.8966238409995648,
+        "predicted_pump_high_eur_per_l": 1.962367922806824,
+        "predicted_pump_3w_eur_per_l": 1.887511392626397,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -17381,28 +17482,33 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.754,
             "station_count": 4
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.754,
+            "station_count": 4
           }
         ],
         "stations": []
       },
       "diesel": {
         "fuel_type": "diesel",
-        "crowd_median_eur_per_litre": 2.12,
-        "station_count": 13,
+        "crowd_median_eur_per_litre": 2.129,
+        "station_count": 12,
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.02406420364947082,
-        "basis_raw_eur_per_litre": 0.042575129533679146,
+        "basis_eur_per_litre": 0.028988948306595284,
+        "basis_raw_eur_per_litre": 0.05314640522875802,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1429642036494703,
-        "predicted_pump_eur_per_l": 2.1271179171012347,
-        "predicted_pump_low_eur_per_l": 2.083467540415137,
-        "predicted_pump_high_eur_per_l": 2.1707682937873325,
-        "predicted_pump_3w_eur_per_l": 2.0959399396443565,
+        "current_pump_eur_per_l": 2.147888948306595,
+        "predicted_pump_eur_per_l": 2.1320426617583594,
+        "predicted_pump_low_eur_per_l": 2.0882438472302356,
+        "predicted_pump_high_eur_per_l": 2.1758414762864833,
+        "predicted_pump_3w_eur_per_l": 2.1008646843014813,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -17869,6 +17975,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.949,
             "station_count": 4
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.949,
+            "station_count": 4
           }
         ],
         "stations": []
@@ -18079,21 +18190,21 @@
       "petrol": {
         "fuel_type": "petrol",
         "crowd_median_eur_per_litre": 1.799,
-        "station_count": 8,
+        "station_count": 10,
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.03942194955691875,
-        "basis_raw_eur_per_litre": 0.08869938650306719,
+        "basis_eur_per_litre": 0.04594871794871791,
+        "basis_raw_eur_per_litre": 0.09189743589743582,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.997821949556919,
-        "predicted_pump_eur_per_l": 1.9762022397892143,
-        "predicted_pump_low_eur_per_l": 1.9420709334390334,
-        "predicted_pump_high_eur_per_l": 2.010333546139395,
-        "predicted_pump_3w_eur_per_l": 1.934217750512417,
+        "current_pump_eur_per_l": 2.004348717948718,
+        "predicted_pump_eur_per_l": 1.9827290081810134,
+        "predicted_pump_low_eur_per_l": 1.9493475601421717,
+        "predicted_pump_high_eur_per_l": 2.016110456219855,
+        "predicted_pump_3w_eur_per_l": 1.940744518904216,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -18725,9 +18836,26 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.799,
             "station_count": 11
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.799,
+            "station_count": 13
           }
         ],
         "stations": [
+          {
+            "name": "Certa",
+            "brand": "Certa",
+            "price_eur_per_litre": 1.599,
+            "reported_at": "2026-12-17T11:17:49.423525+00:00"
+          },
+          {
+            "name": "Certa",
+            "brand": "Certa",
+            "price_eur_per_litre": 1.599,
+            "reported_at": "2026-12-17T11:05:19.498262+00:00"
+          },
           {
             "name": "Circle K",
             "brand": "Circle K",
@@ -18739,21 +18867,21 @@
       "diesel": {
         "fuel_type": "diesel",
         "crowd_median_eur_per_litre": 1.899,
-        "station_count": 10,
+        "station_count": 9,
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.0033641618497110004,
-        "basis_raw_eur_per_litre": 0.006728323699422001,
+        "basis_eur_per_litre": 0.006224270868253623,
+        "basis_raw_eur_per_litre": 0.013140127388535427,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1222641618497105,
-        "predicted_pump_eur_per_l": 2.106417875301475,
-        "predicted_pump_low_eur_per_l": 2.06223545624062,
-        "predicted_pump_high_eur_per_l": 2.1506002943623295,
-        "predicted_pump_3w_eur_per_l": 2.0752398978445967,
+        "current_pump_eur_per_l": 2.125124270868253,
+        "predicted_pump_eur_per_l": 2.1092779843200176,
+        "predicted_pump_low_eur_per_l": 2.0648416686078774,
+        "predicted_pump_high_eur_per_l": 2.1537143000321577,
+        "predicted_pump_3w_eur_per_l": 2.0781000068631394,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -19385,6 +19513,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.899,
             "station_count": 14
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.899,
+            "station_count": 14
           }
         ],
         "stations": [
@@ -19393,12 +19526,6 @@
             "brand": "Top",
             "price_eur_per_litre": 1.799,
             "reported_at": "2026-12-16T11:52:05.45221+00:00"
-          },
-          {
-            "name": "Clarke's Auto Service (Ballina)",
-            "brand": null,
-            "price_eur_per_litre": 1.839,
-            "reported_at": "2026-12-03T10:45:15.244011+00:00"
           }
         ]
       },
@@ -19643,22 +19770,22 @@
       "county": "Meath",
       "petrol": {
         "fuel_type": "petrol",
-        "crowd_median_eur_per_litre": 1.964,
-        "station_count": 30,
+        "crowd_median_eur_per_litre": 1.959,
+        "station_count": 31,
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.03974273858921146,
-        "basis_raw_eur_per_litre": 0.05299031811894861,
+        "basis_eur_per_litre": 0.039048848616977834,
+        "basis_raw_eur_per_litre": 0.051645251396648106,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9981427385892117,
-        "predicted_pump_eur_per_l": 1.976523028821507,
-        "predicted_pump_low_eur_per_l": 1.9452289227762802,
-        "predicted_pump_high_eur_per_l": 2.0078171348667335,
-        "predicted_pump_3w_eur_per_l": 1.9345385395447097,
+        "current_pump_eur_per_l": 1.997448848616978,
+        "predicted_pump_eur_per_l": 1.9758291388492732,
+        "predicted_pump_low_eur_per_l": 1.944569841771203,
+        "predicted_pump_high_eur_per_l": 2.0070884359273435,
+        "predicted_pump_3w_eur_per_l": 1.933844649572476,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -20290,28 +20417,33 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.714,
             "station_count": 6
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.699,
+            "station_count": 7
           }
         ],
         "stations": []
       },
       "diesel": {
         "fuel_type": "diesel",
-        "crowd_median_eur_per_litre": 2.128,
-        "station_count": 29,
-        "window_days": 180,
-        "stale": true,
+        "crowd_median_eur_per_litre": 1.864,
+        "station_count": 8,
+        "window_days": 30,
+        "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.03760714760196655,
-        "basis_raw_eur_per_litre": 0.05057512953367915,
+        "basis_eur_per_litre": -0.0283579024569123,
+        "basis_raw_eur_per_litre": -0.06380528052805268,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.156507147601966,
-        "predicted_pump_eur_per_l": 2.1406608610537305,
-        "predicted_pump_low_eur_per_l": 2.098006274661692,
-        "predicted_pump_high_eur_per_l": 2.183315447445769,
-        "predicted_pump_3w_eur_per_l": 2.1094828835968524,
+        "current_pump_eur_per_l": 2.090542097543087,
+        "predicted_pump_eur_per_l": 2.0746958109948515,
+        "predicted_pump_low_eur_per_l": 2.0299441500863558,
+        "predicted_pump_high_eur_per_l": 2.119447471903347,
+        "predicted_pump_3w_eur_per_l": 2.0435178335379733,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -20943,9 +21075,20 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.868,
             "station_count": 7
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.864,
+            "station_count": 8
           }
         ],
         "stations": [
+          {
+            "name": "Rory's Shop & Deli",
+            "brand": "Maxol",
+            "price_eur_per_litre": 1.768,
+            "reported_at": "2026-12-17T12:10:31.396853+00:00"
+          },
           {
             "name": "Go",
             "brand": "Go",
@@ -21147,22 +21290,22 @@
       "county": "Monaghan",
       "petrol": {
         "fuel_type": "petrol",
-        "crowd_median_eur_per_litre": 2.014,
-        "station_count": 6,
+        "crowd_median_eur_per_litre": 2.028,
+        "station_count": 5,
         "window_days": 180,
         "stale": true,
         "low_sample": true,
-        "basis_eur_per_litre": 0.03862136929460566,
-        "basis_raw_eur_per_litre": 0.10299031811894843,
+        "basis_eur_per_litre": 0.04021508379888269,
+        "basis_raw_eur_per_litre": 0.12064525139664806,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9970213692946057,
-        "predicted_pump_eur_per_l": 1.975401659526901,
-        "predicted_pump_low_eur_per_l": 1.9400559232469776,
-        "predicted_pump_high_eur_per_l": 2.0107473958068245,
-        "predicted_pump_3w_eur_per_l": 1.9334171702501037,
+        "current_pump_eur_per_l": 1.9986150837988828,
+        "predicted_pump_eur_per_l": 1.976995374031178,
+        "predicted_pump_low_eur_per_l": 1.9407073446940828,
+        "predicted_pump_high_eur_per_l": 2.0132834033682734,
+        "predicted_pump_3w_eur_per_l": 1.9350108847543808,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -21320,22 +21463,22 @@
       },
       "diesel": {
         "fuel_type": "diesel",
-        "crowd_median_eur_per_litre": 2.129,
-        "station_count": 9,
+        "crowd_median_eur_per_litre": 2.144,
+        "station_count": 8,
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.02443032451595323,
-        "basis_raw_eur_per_litre": 0.05157512953367904,
+        "basis_eur_per_litre": 0.030287291212781398,
+        "basis_raw_eur_per_litre": 0.06814640522875814,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.143330324515953,
-        "predicted_pump_eur_per_l": 2.1274840379677173,
-        "predicted_pump_low_eur_per_l": 2.083047722255577,
-        "predicted_pump_high_eur_per_l": 2.1719203536798575,
-        "predicted_pump_3w_eur_per_l": 2.0963060605108392,
+        "current_pump_eur_per_l": 2.149187291212781,
+        "predicted_pump_eur_per_l": 2.1333410046645453,
+        "predicted_pump_low_eur_per_l": 2.0885893437560497,
+        "predicted_pump_high_eur_per_l": 2.178092665573041,
+        "predicted_pump_3w_eur_per_l": 2.1021630272076672,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -21492,16 +21635,14 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.879,
             "station_count": 3
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.879,
+            "station_count": 3
           }
         ],
-        "stations": [
-          {
-            "name": "Circle K",
-            "brand": "Circle K",
-            "price_eur_per_litre": 1.829,
-            "reported_at": "2026-12-13T17:11:31.026287+00:00"
-          }
-        ]
+        "stations": []
       },
       "brand_stations": [
         {
@@ -21578,17 +21719,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": true,
-        "basis_eur_per_litre": -0.046121633715727056,
-        "basis_raw_eur_per_litre": -0.11200968188105143,
+        "basis_eur_per_litre": -0.04461666118961555,
+        "basis_raw_eur_per_litre": -0.10835474860335204,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.912278366284273,
-        "predicted_pump_eur_per_l": 1.8906586565165684,
-        "predicted_pump_low_eur_per_l": 1.8560016689461576,
-        "predicted_pump_high_eur_per_l": 1.9253156440869792,
-        "predicted_pump_3w_eur_per_l": 1.848674167239771,
+        "current_pump_eur_per_l": 1.9137833388103846,
+        "predicted_pump_eur_per_l": 1.89216362904268,
+        "predicted_pump_low_eur_per_l": 1.8575066414722692,
+        "predicted_pump_high_eur_per_l": 1.9268206166130908,
+        "predicted_pump_3w_eur_per_l": 1.8501791397658827,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -21820,6 +21961,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.694,
             "station_count": 4
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.694,
+            "station_count": 4
           }
         ],
         "stations": []
@@ -21831,17 +21977,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.0008250678509748297,
-        "basis_raw_eur_per_litre": 0.0015751295336792204,
+        "basis_eur_per_litre": 0.0016481170245876274,
+        "basis_raw_eur_per_litre": 0.003146405228758198,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1197250678509745,
-        "predicted_pump_eur_per_l": 2.103878781302739,
-        "predicted_pump_low_eur_per_l": 2.059905186235245,
-        "predicted_pump_high_eur_per_l": 2.1478523763702326,
-        "predicted_pump_3w_eur_per_l": 2.0727008038458608,
+        "current_pump_eur_per_l": 2.1205481170245872,
+        "predicted_pump_eur_per_l": 2.1047018304763516,
+        "predicted_pump_low_eur_per_l": 2.060728235408858,
+        "predicted_pump_high_eur_per_l": 2.1486754255438454,
+        "predicted_pump_3w_eur_per_l": 2.0735238530194735,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -22263,6 +22409,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.879,
             "station_count": 5
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.879,
+            "station_count": 5
           }
         ],
         "stations": []
@@ -22396,17 +22547,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.03708562806488113,
-        "basis_raw_eur_per_litre": 0.06799031811894873,
+        "basis_eur_per_litre": 0.03907922803453534,
+        "basis_raw_eur_per_litre": 0.07164525139664812,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9954856280648812,
-        "predicted_pump_eur_per_l": 1.9738659182971765,
-        "predicted_pump_low_eur_per_l": 1.940993877393547,
-        "predicted_pump_high_eur_per_l": 2.006737959200806,
-        "predicted_pump_3w_eur_per_l": 1.9318814290203792,
+        "current_pump_eur_per_l": 1.9974792280345355,
+        "predicted_pump_eur_per_l": 1.9758595182668308,
+        "predicted_pump_low_eur_per_l": 1.9429874773632012,
+        "predicted_pump_high_eur_per_l": 2.00873155917046,
+        "predicted_pump_3w_eur_per_l": 1.9338750289900335,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -22748,6 +22899,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.709,
             "station_count": 3
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.709,
+            "station_count": 3
           }
         ],
         "stations": []
@@ -22759,17 +22915,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.02701554404145093,
-        "basis_raw_eur_per_litre": 0.05157512953367904,
+        "basis_eur_per_litre": 0.027838593215063726,
+        "basis_raw_eur_per_litre": 0.05314640522875802,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1459155440414506,
-        "predicted_pump_eur_per_l": 2.130069257493215,
-        "predicted_pump_low_eur_per_l": 2.086095662425721,
-        "predicted_pump_high_eur_per_l": 2.1740428525607087,
-        "predicted_pump_3w_eur_per_l": 2.098891280036337,
+        "current_pump_eur_per_l": 2.1467385932150633,
+        "predicted_pump_eur_per_l": 2.1308923066668277,
+        "predicted_pump_low_eur_per_l": 2.086918711599334,
+        "predicted_pump_high_eur_per_l": 2.1748659017343215,
+        "predicted_pump_3w_eur_per_l": 2.0997143292099496,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -23251,6 +23407,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.929,
             "station_count": 3
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.929,
+            "station_count": 3
           }
         ],
         "stations": []
@@ -23556,17 +23717,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": true,
-        "basis_eur_per_litre": 0.030525043177893025,
-        "basis_raw_eur_per_litre": 0.09157512953367908,
+        "basis_eur_per_litre": 0.031048801742919352,
+        "basis_raw_eur_per_litre": 0.09314640522875806,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1494250431778927,
-        "predicted_pump_eur_per_l": 2.133578756629657,
-        "predicted_pump_low_eur_per_l": 2.087161236725326,
-        "predicted_pump_high_eur_per_l": 2.179996276533988,
-        "predicted_pump_3w_eur_per_l": 2.102400779172779,
+        "current_pump_eur_per_l": 2.149948801742919,
+        "predicted_pump_eur_per_l": 2.1341025151946833,
+        "predicted_pump_low_eur_per_l": 2.0876849952903522,
+        "predicted_pump_high_eur_per_l": 2.1805200350990144,
+        "predicted_pump_3w_eur_per_l": 2.102924537737805,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -23981,22 +24142,22 @@
       "county": "Tipperary",
       "petrol": {
         "fuel_type": "petrol",
-        "crowd_median_eur_per_litre": 1.979,
-        "station_count": 19,
+        "crowd_median_eur_per_litre": 1.959,
+        "station_count": 18,
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.04454538083655262,
-        "basis_raw_eur_per_litre": 0.06799031811894873,
+        "basis_eur_per_litre": 0.03320051875498807,
+        "basis_raw_eur_per_litre": 0.051645251396648106,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 2.002945380836553,
-        "predicted_pump_eur_per_l": 1.981325671068848,
-        "predicted_pump_low_eur_per_l": 1.9494132907041946,
-        "predicted_pump_high_eur_per_l": 2.0132380514335013,
-        "predicted_pump_3w_eur_per_l": 1.9393411817920507,
+        "current_pump_eur_per_l": 1.9916005187549881,
+        "predicted_pump_eur_per_l": 1.9699808089872834,
+        "predicted_pump_low_eur_per_l": 1.9379757926121917,
+        "predicted_pump_high_eur_per_l": 2.0019858253623752,
+        "predicted_pump_3w_eur_per_l": 1.9279963197104861,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -24628,6 +24789,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.809,
             "station_count": 6
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.809,
+            "station_count": 6
           }
         ],
         "stations": []
@@ -24639,17 +24805,17 @@
         "window_days": 180,
         "stale": true,
         "low_sample": false,
-        "basis_eur_per_litre": 0.015410806809770885,
-        "basis_raw_eur_per_litre": 0.021575129533679238,
+        "basis_eur_per_litre": 0.016533146591970155,
+        "basis_raw_eur_per_litre": 0.023146405228758216,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1343108068097703,
-        "predicted_pump_eur_per_l": 2.1184645202615346,
-        "predicted_pump_low_eur_per_l": 2.075679170501728,
-        "predicted_pump_high_eur_per_l": 2.1612498700213414,
-        "predicted_pump_3w_eur_per_l": 2.0872865428046565,
+        "current_pump_eur_per_l": 2.1354331465919696,
+        "predicted_pump_eur_per_l": 2.119586860043734,
+        "predicted_pump_low_eur_per_l": 2.0768015102839272,
+        "predicted_pump_high_eur_per_l": 2.1623722098035407,
+        "predicted_pump_3w_eur_per_l": 2.088408882586856,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -25281,6 +25447,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.929,
             "station_count": 7
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.929,
+            "station_count": 7
           }
         ],
         "stations": []
@@ -25531,17 +25702,17 @@
         "window_days": 30,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.04411896551724148,
-        "basis_raw_eur_per_litre": 0.08823793103448296,
+        "basis_eur_per_litre": 0.04522711864406803,
+        "basis_raw_eur_per_litre": 0.09045423728813606,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 2.0025189655172415,
-        "predicted_pump_eur_per_l": 1.980899255749537,
-        "predicted_pump_low_eur_per_l": 1.9475178077106954,
-        "predicted_pump_high_eur_per_l": 2.014280703788379,
-        "predicted_pump_3w_eur_per_l": 1.9389147664727395,
+        "current_pump_eur_per_l": 2.003627118644068,
+        "predicted_pump_eur_per_l": 1.9820074088763635,
+        "predicted_pump_low_eur_per_l": 1.9486259608375218,
+        "predicted_pump_high_eur_per_l": 2.015388856915205,
+        "predicted_pump_3w_eur_per_l": 1.9400229195995662,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -26173,6 +26344,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.834,
             "station_count": 10
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.834,
+            "station_count": 10
           }
         ],
         "stations": [
@@ -26191,17 +26367,17 @@
         "window_days": 30,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.056371138443935716,
-        "basis_raw_eur_per_litre": 0.09973355263157857,
+        "basis_eur_per_litre": 0.05719701535370925,
+        "basis_raw_eur_per_litre": 0.10119471947194714,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1752711384439354,
-        "predicted_pump_eur_per_l": 2.1594248518956998,
-        "predicted_pump_low_eur_per_l": 2.115774475209602,
-        "predicted_pump_high_eur_per_l": 2.2030752285817976,
-        "predicted_pump_3w_eur_per_l": 2.1282468744388217,
+        "current_pump_eur_per_l": 2.176097015353709,
+        "predicted_pump_eur_per_l": 2.1602507288054733,
+        "predicted_pump_low_eur_per_l": 2.1166003521193755,
+        "predicted_pump_high_eur_per_l": 2.203901105491571,
+        "predicted_pump_3w_eur_per_l": 2.129072751348595,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -26833,16 +27009,14 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 2.029,
             "station_count": 13
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 2.029,
+            "station_count": 13
           }
         ],
-        "stations": [
-          {
-            "name": "Top Oil Park Road Service Station",
-            "brand": "Top",
-            "price_eur_per_litre": 1.839,
-            "reported_at": "2026-12-07T09:52:12.00232+00:00"
-          }
-        ]
+        "stations": []
       },
       "brand_stations": [
         {
@@ -26982,17 +27156,17 @@
         "window_days": 30,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.01032796934865902,
-        "basis_raw_eur_per_litre": 0.023237931034482795,
+        "basis_eur_per_litre": 0.01131299435028262,
+        "basis_raw_eur_per_litre": 0.025454237288135895,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9687279693486592,
-        "predicted_pump_eur_per_l": 1.9471082595809546,
-        "predicted_pump_low_eur_per_l": 1.9129769532307737,
-        "predicted_pump_high_eur_per_l": 1.9812395659311355,
-        "predicted_pump_3w_eur_per_l": 1.9051237703041572,
+        "current_pump_eur_per_l": 1.9697129943502827,
+        "predicted_pump_eur_per_l": 1.948093284582578,
+        "predicted_pump_low_eur_per_l": 1.913961978232397,
+        "predicted_pump_high_eur_per_l": 1.982224590932759,
+        "predicted_pump_3w_eur_per_l": 1.9061087953057807,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -27624,6 +27798,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.769,
             "station_count": 8
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.769,
+            "station_count": 8
           }
         ],
         "stations": []
@@ -27635,17 +27814,17 @@
         "window_days": 30,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": -0.009599896121883781,
-        "basis_raw_eur_per_litre": -0.020266447368421314,
+        "basis_eur_per_litre": -0.008907764460656565,
+        "basis_raw_eur_per_litre": -0.018805280528052748,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.1093001038781156,
-        "predicted_pump_eur_per_l": 2.09345381732988,
-        "predicted_pump_low_eur_per_l": 2.04901750161774,
-        "predicted_pump_high_eur_per_l": 2.13789013304202,
-        "predicted_pump_3w_eur_per_l": 2.062275839873002,
+        "current_pump_eur_per_l": 2.109992235539343,
+        "predicted_pump_eur_per_l": 2.094145948991107,
+        "predicted_pump_low_eur_per_l": 2.049709633278967,
+        "predicted_pump_high_eur_per_l": 2.1385822647032473,
+        "predicted_pump_3w_eur_per_l": 2.062967971534229,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -28277,6 +28456,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.909,
             "station_count": 9
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.909,
+            "station_count": 9
           }
         ],
         "stations": []
@@ -28451,21 +28635,21 @@
       "petrol": {
         "fuel_type": "petrol",
         "crowd_median_eur_per_litre": 1.688,
-        "station_count": 12,
+        "station_count": 11,
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": -0.01216397099832698,
-        "basis_raw_eur_per_litre": -0.022300613496932797,
+        "basis_eur_per_litre": -0.01000610500610504,
+        "basis_raw_eur_per_litre": -0.019102564102564168,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9462360290016731,
-        "predicted_pump_eur_per_l": 1.9246163192339685,
-        "predicted_pump_low_eur_per_l": 1.8917442783303389,
-        "predicted_pump_high_eur_per_l": 1.957488360137598,
-        "predicted_pump_3w_eur_per_l": 1.8826318299571712,
+        "current_pump_eur_per_l": 1.948393894993895,
+        "predicted_pump_eur_per_l": 1.9267741852261904,
+        "predicted_pump_low_eur_per_l": 1.8936696238749082,
+        "predicted_pump_high_eur_per_l": 1.9598787465774725,
+        "predicted_pump_3w_eur_per_l": 1.884789695949393,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -29097,6 +29281,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.704,
             "station_count": 18
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.704,
+            "station_count": 18
           }
         ],
         "stations": [
@@ -29113,37 +29302,31 @@
             "reported_at": "2026-12-15T23:49:30.790059+00:00"
           },
           {
-            "name": "Circle K Express Clonard",
-            "brand": "Circle K",
+            "name": "Drive",
+            "brand": "Independent",
             "price_eur_per_litre": 1.659,
-            "reported_at": "2026-12-11T22:24:44.136616+00:00"
-          },
-          {
-            "name": "Applegreen",
-            "brand": "Applegreen",
-            "price_eur_per_litre": 1.659,
-            "reported_at": "2026-12-13T10:30:36.585201+00:00"
+            "reported_at": "2026-12-16T21:07:47.939505+00:00"
           }
         ]
       },
       "diesel": {
         "fuel_type": "diesel",
-        "crowd_median_eur_per_litre": 1.864,
+        "crowd_median_eur_per_litre": 1.859,
         "station_count": 10,
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": -0.01413583815028896,
-        "basis_raw_eur_per_litre": -0.02827167630057792,
+        "basis_eur_per_litre": -0.013429936305732304,
+        "basis_raw_eur_per_litre": -0.026859872611464608,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.104764161849711,
-        "predicted_pump_eur_per_l": 2.088917875301475,
-        "predicted_pump_low_eur_per_l": 2.0447354562406206,
-        "predicted_pump_high_eur_per_l": 2.13310029436233,
-        "predicted_pump_3w_eur_per_l": 2.0577398978445967,
+        "current_pump_eur_per_l": 2.105470063694267,
+        "predicted_pump_eur_per_l": 2.0896237771460315,
+        "predicted_pump_low_eur_per_l": 2.045441358085177,
+        "predicted_pump_high_eur_per_l": 2.133806196206886,
+        "predicted_pump_3w_eur_per_l": 2.0584457996891534,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -29775,6 +29958,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.914,
             "station_count": 16
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.914,
+            "station_count": 16
           }
         ],
         "stations": [
@@ -29785,10 +29973,10 @@
             "reported_at": "2026-12-15T23:49:30.790059+00:00"
           },
           {
-            "name": "Applegreen",
-            "brand": "Applegreen",
-            "price_eur_per_litre": 1.848,
-            "reported_at": "2026-12-06T16:57:38.437749+00:00"
+            "name": "Drive",
+            "brand": "Independent",
+            "price_eur_per_litre": 1.799,
+            "reported_at": "2026-12-16T21:07:47.939505+00:00"
           }
         ]
       },
@@ -29953,21 +30141,21 @@
       "petrol": {
         "fuel_type": "petrol",
         "crowd_median_eur_per_litre": 1.708,
-        "station_count": 9,
+        "station_count": 8,
         "window_days": 14,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": -0.0010897642880207904,
-        "basis_raw_eur_per_litre": -0.0023006134969327796,
+        "basis_eur_per_litre": 0.0003988603988603777,
+        "basis_raw_eur_per_litre": 0.0008974358974358498,
         "trend": "down",
         "predicted_weekly_return": -0.019474977261807216,
         "confidence": 0.6327589684294321,
         "r2": 0.09661703028426319,
-        "current_pump_eur_per_l": 1.9573102357119794,
-        "predicted_pump_eur_per_l": 1.9356905259442747,
-        "predicted_pump_low_eur_per_l": 1.9019737486194785,
-        "predicted_pump_high_eur_per_l": 1.9694073032690709,
-        "predicted_pump_3w_eur_per_l": 1.8937060366674774,
+        "current_pump_eur_per_l": 1.9587988603988604,
+        "predicted_pump_eur_per_l": 1.9371791506311558,
+        "predicted_pump_low_eur_per_l": 1.9030478442809748,
+        "predicted_pump_high_eur_per_l": 1.9713104569813367,
+        "predicted_pump_3w_eur_per_l": 1.8951946613543584,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -30599,6 +30787,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.734,
             "station_count": 16
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.734,
+            "station_count": 16
           }
         ],
         "stations": []
@@ -30610,17 +30803,17 @@
         "window_days": 30,
         "stale": false,
         "low_sample": false,
-        "basis_eur_per_litre": 0.009347472299168868,
-        "basis_raw_eur_per_litre": 0.01973355263157872,
+        "basis_eur_per_litre": 0.010039603960396083,
+        "basis_raw_eur_per_litre": 0.021194719471947288,
         "trend": "down",
         "predicted_weekly_return": -0.010864079460217219,
         "confidence": 0.5836044661002604,
         "r2": 0.12950723425166405,
-        "current_pump_eur_per_l": 2.128247472299168,
-        "predicted_pump_eur_per_l": 2.1124011857509326,
-        "predicted_pump_low_eur_per_l": 2.0679648700387925,
-        "predicted_pump_high_eur_per_l": 2.1568375014630727,
-        "predicted_pump_3w_eur_per_l": 2.0812232082940545,
+        "current_pump_eur_per_l": 2.128939603960396,
+        "predicted_pump_eur_per_l": 2.11309331741216,
+        "predicted_pump_low_eur_per_l": 2.06865700170002,
+        "predicted_pump_high_eur_per_l": 2.1575296331243004,
+        "predicted_pump_3w_eur_per_l": 2.081915339955282,
         "origin_snapshot_date": null,
         "observations": [
           {
@@ -31252,6 +31445,11 @@
             "date": "2026-12-16",
             "median_eur_per_litre": 1.949,
             "station_count": 9
+          },
+          {
+            "date": "2026-12-17",
+            "median_eur_per_litre": 1.949,
+            "station_count": 9
           }
         ],
         "stations": []
@@ -31345,38 +31543,38 @@
     {
       "fuel_type": "diesel",
       "window_days": 14,
-      "median_eur_per_litre": 1.892271676300578,
-      "station_count": 173
+      "median_eur_per_litre": 1.8858598726114646,
+      "station_count": 157
     },
     {
       "fuel_type": "diesel",
       "window_days": 30,
-      "median_eur_per_litre": 1.9292664473684213,
-      "station_count": 304
+      "median_eur_per_litre": 1.9278052805280528,
+      "station_count": 303
     },
     {
       "fuel_type": "diesel",
       "window_days": 180,
-      "median_eur_per_litre": 2.077424870466321,
-      "station_count": 772
+      "median_eur_per_litre": 2.075853594771242,
+      "station_count": 765
     },
     {
       "fuel_type": "petrol",
       "window_days": 14,
-      "median_eur_per_litre": 1.7103006134969327,
-      "station_count": 163
+      "median_eur_per_litre": 1.7071025641025641,
+      "station_count": 156
     },
     {
       "fuel_type": "petrol",
       "window_days": 30,
-      "median_eur_per_litre": 1.745762068965517,
-      "station_count": 290
+      "median_eur_per_litre": 1.743545762711864,
+      "station_count": 295
     },
     {
       "fuel_type": "petrol",
       "window_days": 180,
-      "median_eur_per_litre": 1.9110096818810514,
-      "station_count": 723
+      "median_eur_per_litre": 1.907354748603352,
+      "station_count": 716
     }
   ],
   "counties_without_data": [],
